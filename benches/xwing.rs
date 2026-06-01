@@ -3,7 +3,7 @@ use criterion::{
     criterion_group, criterion_main, measurement::Measurement, BenchmarkGroup, Criterion,
 };
 
-use bedrock::xwing::*;
+use tectonic_bedrock::xwing::*;
 
 fn bench_keygen<'a, M: Measurement>(group: &mut BenchmarkGroup<'a, M>) {
     group.bench_function("KeyGen Ml-Kem-512", |b| {
